@@ -5,6 +5,13 @@ A practical, beginner-friendly learning path for understanding and building AI a
 **Audience:** Everyone, including non-technical learners and developers.  
 **Approach:** Plain-language explanations, step-by-step tutorials, runnable examples, diagrams, exercises, and projects.
 
+## Start learning
+
+1. [What is Agentic AI?](tutorials/01-agentic-ai-fundamentals/README.md)
+2. [Learning roadmap](docs/ROADMAP.md)
+3. [Agentic AI glossary](docs/GLOSSARY.md)
+4. [First runnable agent](examples/01-first-agent/)
+
 ## What you'll learn
 
 - What AI agents are and how they differ from chatbots and traditional automation
@@ -19,37 +26,34 @@ A practical, beginner-friendly learning path for understanding and building AI a
 
 ## Learning roadmap
 
-1. **Foundations:** AI, LLMs, agents, and the agent lifecycle
-2. **Developer setup:** Node.js, TypeScript, project structure, and local tooling
-3. **Your first agent:** Build a small runnable agent with a clearly defined task
-4. **Tools and actions:** Tool calling, validation, and error handling
-5. **Knowledge and memory:** Files, retrieval, state, and persistence
-6. **Workflows:** Planning, branching, retries, and human-in-the-loop approval
-7. **Multi-agent systems:** Roles, coordination, handoffs, and orchestration
-8. **Production readiness:** Security, testing, evaluation, monitoring, and deployment
-9. **Capstone projects:** Research assistant, business workflow assistant, data analyst, and software engineering assistant
+1. Foundations: AI, LLMs, agents, and the agent lifecycle
+2. Developer setup: Node.js, TypeScript, project structure, and local tooling
+3. Your first agent: build a small runnable agent with a clearly defined task
+4. Tools and actions: tool calling, validation, and error handling
+5. Knowledge and memory: files, retrieval, state, and persistence
+6. Workflows: planning, branching, retries, and human-in-the-loop approval
+7. Multi-agent systems: roles, coordination, handoffs, and orchestration
+8. Production readiness: security, testing, evaluation, monitoring, and deployment
+9. Capstone projects: research assistant, business workflow assistant, data analyst, and software engineering assistant
+
+See the detailed [roadmap](docs/ROADMAP.md) for lesson outcomes and project milestones.
 
 ## Repository structure
 
 ```text
 learn-agentic-ai/
-├── docs/          # Tutorial website content
+├── docs/          # Roadmap, glossary, and tutorial website content
 ├── tutorials/     # Step-by-step lessons
 ├── examples/      # Runnable code examples
 ├── projects/      # End-to-end practical projects
 ├── diagrams/      # Architecture and workflow diagrams
-├── exercises/     # Practice tasks and solutions
-├── assets/        # Images and shared learning assets
-└── README.md
+├── exercises/    # Practice tasks and solutions
+└── assets/        # Images and shared learning assets
 ```
-
-## Getting started
-
-Follow the tutorials in order. Each lesson aims to include learning objectives, prerequisites, clear explanations, diagrams where useful, complete runnable code, exercises, expected outcomes, and troubleshooting notes.
 
 ## Technology
 
-The initial developer examples use **JavaScript, Node.js, and TypeScript**. Frameworks and model providers will be introduced when they help explain a concept. Where practical, examples will include local-model or low-cost alternatives.
+Initial developer examples use **JavaScript, Node.js, and TypeScript**. Frameworks and model providers are introduced only when they help explain a concept. Where practical, examples include local-model or low-cost alternatives.
 
 ## Guiding principles
 
@@ -65,4 +69,4 @@ Issues, corrections, examples, and improvements are welcome. Please open an issu
 
 ## License
 
-A license will be added when the project's reuse and contribution terms are finalized.
+This project is licensed under the [MIT License](LICENSE).
