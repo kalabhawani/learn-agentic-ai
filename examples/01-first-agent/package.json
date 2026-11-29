@@ -1,0 +1,13 @@
+{
+  "name": "learn-agentic-ai-first-agent",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A tiny dependency-free agent loop for learning the fundamentals.",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
