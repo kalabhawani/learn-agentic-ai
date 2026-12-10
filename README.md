@@ -10,7 +10,8 @@ A practical, beginner-friendly learning path for understanding and building AI a
 1. [What is Agentic AI?](tutorials/01-agentic-ai-fundamentals/README.md)
 2. [Learning roadmap](docs/ROADMAP.md)
 3. [Agentic AI glossary](docs/GLOSSARY.md)
-4. [First runnable agent](examples/01-first-agent/)
+4. [Example 1: First agent loop](examples/01-first-agent/)
+5. [Example 2: Tool-using AI agent with Ollama](examples/02-tool-using-agent/)
 
 ## What you'll learn
 
